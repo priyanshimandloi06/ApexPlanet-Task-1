@@ -2,26 +2,50 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My First Webpage</title>
+    <title>Task 2 – Intermediate HTML, CSS & JS</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Welcome to My First Webpage</h1>
+    <!-- Navigation (Flexbox) -->
+    <nav class="navbar">
+        <h2>My Web App</h2>
+        <ul>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#todo">To-Do</a></li>
+        </ul>
+    </nav>
 
-    <p>
-        This is my first internship task. I am learning the basics of 
-        Web Development using HTML, CSS, and JavaScript.
-    </p>
+    <!-- Main Content (CSS Grid) -->
+    <div class="container">
 
-    <img src="https://via.placeholder.com/300" alt="Sample Image">
+        <!-- Contact Form -->
+        <section id="contact" class="card">
+            <h3>Contact Form</h3>
+            <form id="contactForm">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
 
-    <p>
-        Visit my favorite website:
-        <a href="https://www.google.com" target="_blank">Google</a>
-    </p>
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
 
-    <button onclick="showMessage()">Click Me</button>
+                <label>Message</label>
+                <textarea id="message" placeholder="Your message"></textarea>
+
+                <button type="submit">Submit</button>
+                <p id="error"></p>
+            </form>
+        </section>
+
+        <!-- To-Do List -->
+        <section id="todo" class="card">
+            <h3>To-Do List</h3>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </section>
+
+    </div>
 
     <script src="script.js"></script>
 </body>
